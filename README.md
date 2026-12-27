@@ -1,2 +1,4 @@
-# bilivision-updates
-BiliVision update feed only. No source code.
+# BiliVision Updates
+
+This repository contains only the public update feed (`version.json`) for BiliVision.
+It does not contain the application source code.
